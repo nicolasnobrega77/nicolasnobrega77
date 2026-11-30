@@ -93,6 +93,14 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 
 ### Experiências anteriores
 
+- **Stone — Sales Specialist & Acting Team Lead (mar. 2025–jul. 2025):** atuação
+  híbrida em Bagé/RS, com estratégias comerciais B2B e soluções de tecnologia
+  financeira; gestão de carteiras de alto valor em Salesforce; análise de KPIs;
+  relacionamento com clientes estratégicos; e liderança substituta de equipe.
+- **Stone — Sales Representative (fev. 2023–mar. 2025):** gestão e expansão de
+  carteira B2B, prospecção, consultoria em meios de pagamento e soluções
+  financeiras, acompanhamento de funil e indicadores, pós-venda e suporte
+  técnico-comercial orientado à retenção e satisfação do cliente.
 - **Analista de Dados Júnior — Unisinos (2019–2020):** pesquisa e tratamento de
   dados públicos, relatórios técnicos, indicadores, R Studio e visualização web.
 - **Estágio em Desenvolvimento de Software — IFRS (2014–2015):** aplicação web
