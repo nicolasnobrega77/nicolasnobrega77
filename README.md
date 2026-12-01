@@ -33,6 +33,7 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 ### Qualidade e automação
 
 ![Playwright](https://img.shields.io/badge/Playwright-45BA4B?style=flat-square&logo=playwright&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
@@ -78,6 +79,7 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 | [TLS & HTTP Audit Lab](https://github.com/nicolasnobrega77/tls-http-audit-lab) | Validação defensiva de TLS, HTTP, certificados e NSEs autorizados | Bash, curl, Nmap |
 | [QA Engineering Toolkit](https://github.com/nicolasnobrega77/qa-engineering-toolkit) | Validação de CSV de testes e prevenção de publicação de dados sensíveis | Python |
 | [Kiro QA Test Generator Skill](https://github.com/nicolasnobrega77/kiro-qa-test-generator-skill) | Análise de requisitos e geração estruturada de testes com IA e guardrails | Python, Kiro, IA |
+| [Cypress Evidence Orchestrator](https://github.com/nicolasnobrega77/cypress-evidence-orchestrator) | Coleta temporal de screenshots, vídeos, chamadas de rede e dossiês de evidência em ondas paralelas | Cypress, Bash, JavaScript, Xvfb, GitHub Actions |
 | [Mapas da violência contra mulheres na RMPA — 2019](https://github.com/nicolasnobrega77/mapas-violencia-rmpa-2019) | Dados públicos, indicadores territoriais e três mapas interativos publicados pelo IHU/Unisinos | R, RStudio, R Markdown, Leaflet, OpenStreetMap, HTML |
 
 ## Atuação profissional
