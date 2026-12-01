@@ -83,6 +83,7 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 | [QA Engineering Toolkit](https://github.com/nicolasnobrega77/qa-engineering-toolkit) | Validação de CSV de testes e prevenção de publicação de dados sensíveis | Python |
 | [Kiro QA Test Generator Skill](https://github.com/nicolasnobrega77/kiro-qa-test-generator-skill) | Análise de requisitos e geração estruturada de testes com IA e guardrails | Python, Kiro, IA |
 | [Cypress Evidence Orchestrator](https://github.com/nicolasnobrega77/cypress-evidence-orchestrator) | Coleta temporal de screenshots, vídeos, chamadas de rede e dossiês de evidência em ondas paralelas | Cypress, Bash, JavaScript, Xvfb, GitHub Actions |
+| [Insomnia Sequential API Runner](https://github.com/nicolasnobrega77/insomnia-sequential-api-runner) | Execução sequencial configurável de APIs com status HTTP, tempos, resumo e asserções | Insomnia, JavaScript, APIs, GitHub Actions |
 | [Mapas da violência contra mulheres na RMPA — 2019](https://github.com/nicolasnobrega77/mapas-violencia-rmpa-2019) | Dados públicos, indicadores territoriais e três mapas interativos publicados pelo IHU/Unisinos | R, RStudio, R Markdown, Leaflet, OpenStreetMap, HTML |
 
 ## Atuação profissional
