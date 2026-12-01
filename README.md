@@ -42,6 +42,7 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square&logo=linux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
 ### Desenvolvimento, dados e infraestrutura
 
