@@ -45,6 +45,8 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white)
@@ -76,7 +78,7 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 | [TLS & HTTP Audit Lab](https://github.com/nicolasnobrega77/tls-http-audit-lab) | Validação defensiva de TLS, HTTP, certificados e NSEs autorizados | Bash, curl, Nmap |
 | [QA Engineering Toolkit](https://github.com/nicolasnobrega77/qa-engineering-toolkit) | Validação de CSV de testes e prevenção de publicação de dados sensíveis | Python |
 | [Kiro QA Test Generator Skill](https://github.com/nicolasnobrega77/kiro-qa-test-generator-skill) | Análise de requisitos e geração estruturada de testes com IA e guardrails | Python, Kiro, IA |
-| [Mapas da violência contra mulheres na RMPA — 2019](https://github.com/nicolasnobrega77/mapas-violencia-rmpa-2019) | Dados públicos, indicadores territoriais e três mapas interativos publicados pelo IHU/Unisinos | RStudio, R, HTML, visualização geográfica |
+| [Mapas da violência contra mulheres na RMPA — 2019](https://github.com/nicolasnobrega77/mapas-violencia-rmpa-2019) | Dados públicos, indicadores territoriais e três mapas interativos publicados pelo IHU/Unisinos | R, RStudio, R Markdown, Leaflet, OpenStreetMap, HTML |
 
 ## Atuação profissional
 
