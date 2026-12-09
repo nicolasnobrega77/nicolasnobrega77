@@ -77,6 +77,8 @@ valor e guardrails para o uso responsável de IA no desenvolvimento.
 
 | Projeto | O que demonstra | Tecnologias |
 |---|---|---|
+| [Cypress API Tests — RESTful Booker](https://github.com/nicolasnobrega77/cypress-restful-booker-api-tests) | Automação de API com autenticação, contrato, CRUD, autorização, negativos, massa isolada e pipeline validado | Cypress, JavaScript, REST, GitHub Actions |
+| [Robot Framework API Tests — RESTful Booker](https://github.com/nicolasnobrega77/robot-framework-restful-booker-api-tests) | Automação orientada a keywords, tags, setup/teardown, relatórios HTML e pipeline validado | Robot Framework, Python, RequestsLibrary, GitHub Actions |
 | [Castorzinho Web Performance](https://github.com/nicolasnobrega77/castorzinho-web-performance) | Jornada web, evidências comparativas, métricas e perfis de rede | Playwright, JavaScript |
 | [API Performance Lab](https://github.com/nicolasnobrega77/api-performance-lab-k6) | Carga reproduzível, thresholds e análise de APIs | k6, JavaScript |
 | [MySQL QA Audit Lab](https://github.com/nicolasnobrega77/mysql-qa-audit-lab) | Auditoria de regras, expiração, índices e performance de queries | MySQL, SQL |
